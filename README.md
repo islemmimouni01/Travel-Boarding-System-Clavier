@@ -46,7 +46,7 @@ Système de gestion d'embarquement avec clavier matriciel 4x4 pour saisie des ID
 4. Le système vérifie automatiquement les conflits de sièges
 
 ## Auteur
-[TON NOM]
+Islem Mimouni
 
 ## Date
 Avril 2026
